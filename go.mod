@@ -1,4 +1,4 @@
-module github.com/xmidt-org/wrpmetadata
+module github.com/rdkcentral/wrpmetadata
 
 go 1.24
 
